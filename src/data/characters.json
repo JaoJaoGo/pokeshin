@@ -1,0 +1,451 @@
+[
+    {
+        "id": "traveler-anemo",
+        "name": "Traveler (Anemo)",
+        "rarity": 5,
+        "elementType": "???",
+        "element": "Anemo",
+        "weapon": "Espada",
+        "function": "Sub-dps",
+        "rating": "D",
+        "region": "Região Desconhecida",
+        "description": "O Viajante é o protagonista jogável de Genshin Impact. Na cena de abertura, irmãos gêmeos de outro mundo viajam pelo universo até que Asmoday bloqueia seu caminho. O jogador pode escolher entre Aether (masculino) ou Lumine (feminino) como o Viajante, e o irmão do Viajante acaba capturado. Seu poder de viajar está selado, deixando-os presos em Teyvat. Eles salvam Paimon pescando-a da água e ela os acompanha como sua nova companheira de viagem. Juntos, eles partem em uma jornada para encontrar os Sete e se reunir com o irmão perdido do Viajante. Embora os jogadores possam escolher o nome pelo qual desejam ser chamados, o Irmão do Viajante se refere ao Viajante pelo seu nome verdadeiro, independentemente do nome personalizado. Em Natlan, o Viajante também ganha o Nome Antigo TMN (Tumaini).",
+        "image": "/images/characters/traveler.png",
+        "stats": {
+            "hp": 10875,
+            "atk": 212,
+            "def": 683,
+            "ascensionType": "atkPercent",
+            "ascensionValue": "24.0%"
+        },
+        "strengths": [
+            "Skill e Explosão Elemental oferece controle de grupo.",
+            "Combo de ataque normal pode aplicar Anemo.",
+            "Skill e Explosão Elemental pode absorver e dar dano elemental adicional.",
+            "C6 pode reduzir a resistência elemental dos inimigos."
+        ],
+        "weaknesses": [
+            "Incapaz de se mover ao carregar a Skill Elemental.",
+            "Skill Elemental tem um cooldown longo.",
+            "Explosão Elemental pode errar o alvo facilmente se não se posicionar com cuidado."
+        ],
+        "builds": {
+            "sub-dps": {
+                "bestWeapon": {
+                    "name": "Primordial Jade Cutter",
+                    "rarity": 5,
+                    "baseAtk": 542,
+                    "substat": "Taxa Crítica",
+                    "value": "44.1%",
+                    "refinement": 1,
+                    "skillEffect": "Vida aumenta em 20%. Adicionalmente, providencia um bônus de ATK baseado em 1.2% da Vida máxima do personagem.",
+                    "image": "/images/weapons/primordial-jade-cutter.png"
+                },
+                "replacementWeapons": {
+                    "1": {
+                        "name": "Skyward Blade",
+                        "rarity": 5,
+                        "baseAtk": 608,
+                        "substat": "Recarga de Energia",
+                        "value": "55.1%",
+                        "refinement": 1,
+                        "skillEffect": "Taxa Crítica aumenta em 4%. Após utilizar uma Explosão Elemental: Aumenta a velocidade de movimento e ATK em 10%, e aumenta o dano do ATK normal e carregado em 20% por 12s.",
+                        "image": "/images/weapons/skyward-blade.png"
+                    },
+                    "2": {
+                        "name": "Sacrificial Sword",
+                        "rarity": 4,
+                        "baseAtk": 454,
+                        "substat": "Recarga de Energia",
+                        "value": "61.3%",
+                        "refinement": 5,
+                        "skillEffect": "Após causar dano no oponente com a Skill Elemental, a Skill Elemental possui 80% de chance de zerar seu cooldown. Pode ocorrer uma vez a cada 16s.",
+                        "image": "/images/weapons/sacrificial-sword.png"
+                    },
+                    "3": {
+                        "name": "Iron Sting",
+                        "rarity": 4,
+                        "baseAtk": 510,
+                        "substat": "Proficiência Elemental",
+                        "value": 165,
+                        "refinement": 5,
+                        "skillEffect": "Dar dano elemental aumenta todo o dano em 12%. Podendo acumular 2 vezes. Pode ocorrer uma vez a cada 1s.",
+                        "image": "/images/weapons/iron-sting.png"
+                    }
+                },
+                "bestArtifacts": {
+                    "1": {
+                        "name": "Viridescent Venerer x4",
+                        "2pc": "Dano Bônus de Anemo +15%",
+                        "4pc": "Aumenta o dano de redemoinho em 60%. Diminui a resistência elemental do elemento infundido pelo redemoinho em 40% por 10s.",
+                        "image": "/images/artifacts/viridescent-venerer.png"
+                    }
+                },
+                "artifactMainStats": {
+                    "sands": "Recarga de Energia",
+                    "goblet": "Bônus de Dano Anemo",
+                    "circlet": "Taxa Crítica ou Dano Crítico"
+                },
+                "artifactSubStats": [
+                    "Recarga de Energia",
+                    "Taxa Crítica",
+                    "Dano Crítico"
+                ],
+                "talentPriority": [
+                    "Skill Elemental",
+                    "Explosão Elemental",
+                    "Ataque Normal"
+                ]
+            }
+        },
+        "constellations": {
+            "1": {
+                "name": "Raging Vortex",
+                "effect": "Skill Elemental puxa os inimigos em um raio de 5 metros."
+            },
+            "2": {
+                "name": "Uprising Whirlwind",
+                "effect": "Aumenta a Recarga de Energia em 16%"
+            },
+            "3": {
+                "name": "Sweeping Gust",
+                "effect": "Aumenta o level da Explosão Elemental em 3."
+            },
+            "4": {
+                "name": "Cherishing Breezes",
+                "effect": "Reduza o dano recebido em 10% enquanto estiver usando a Skill Elemental."
+            },
+            "5": {
+                "name": "Vortex Stellaris",
+                "effect": "Aumenta o level da Skill Elemental em 3."
+            },
+            "6": {
+                "name": "Interwined Winds",
+                "effect": "Alvos que recebem dano da Explosão Elemental tem sua Resistência Anemo diminuída em 20%. Se uma absorção elemental ocorrer, então a resistência do elemento correspondente também diminuí em 20%."
+            }
+        },
+        "imageCons": "/images/constellations/traveler-anemo-cons.png",
+        "talents": {
+            "1": {
+                "name": "Slitting Wind",
+                "effect": "O último ataque do combo solta uma lamina de vento, dando 60% do ATK como Dano Anemo para todos os oponentes no caminho."
+            },
+            "2": {
+                "name": "Second Wind",
+                "effect": "Mortes provocadas pela Skill Elemental regenera 2% de Vida por 5s. Esse efeito pode ocorrer uma vez a cada 5s."
+            }
+        }
+    },
+    {
+        "id": "flins",
+        "name": "Flins",
+        "rarity": 5,
+        "elementType": "Disco Lunar",
+        "element": "Electro",
+        "weapon": "Lança",
+        "function": "dps",
+        "rating": "S",
+        "region": "nod-krai",
+        "description": "Kyryll Chudomirovich Flins é um faroleiro de Nod-Krai, guardião solitário do farol e do cemitério no Cemitério da Última Noite. Embora aparente ser enigmático e frio, ele é um cavalheiro culto e cortês, e um dos últimos Fae da Terra da Neve ainda em Nod-Krai.",
+        "image": "/images/characters/flins.png",
+        "stats": {
+            "hp": 12491,
+            "atk": 352,
+            "def": 809,
+            "ascensionType": "Dano Crítico",
+            "ascensionValue": "88.40%"
+        },
+        "strengths": [
+            "Permite a reação Carga Lunar, que por sua vez é uma variante mais forte da reação de Eletricamente Carregado por ter a habilidade de dar Crítico.",
+            "Multiplicadores de alto dano em Carga Lunar, bem como reações consistentes, permitem que o dano de Flins dispare além da maioria das equipes baseadas em Reação Elemental.",
+            "Uma parte do ATK do Flins se converte para Proficiência Elemental, sendo mais fácil de builda-lo com outros stats como ATK, Recarga de Energia, e Crítico em mente."
+        ],
+        "weaknesses": [
+            "Flins é um personagem que é especificamente construído envolta de Carga Lunar, e então isso prejudica a possibilidade de composições variáveis de time. Isso é ainda apoiado pela maior parte de seu dano sendo antecipado e, mesmo assim, só sendo aumentado quando ele está em sua composição de equipe ideal.",
+            "Uma grande parte do dano de Flins vem da sua Explosão Elemental especial, que requer uma quantidade adequada de Recarga de Energia para ser utilizada de forma consistente, fazendo ele depender de Energia se você quer maximizar seu dano."
+        ],
+        "builds": {
+            "dps": {
+                "bestWeapon": {
+                    "name": "Bloodsoaked Ruins",
+                    "rarity": 5,
+                    "baseAtk": 674,
+                    "substat": "Taxa Crítica",
+                    "value": "22.1%",
+                    "refinement": 1,
+                    "skillEffect": "Por 3.5s após utilizar uma Explosão Elemental, o personagem com essa arma equipada tem o seu dano de Carga Lunar dado no oponente aumentado em 36%. Adicionalmente, após fazer a reação de Carga Lunar, o personagem com essa arma equipada terá seu Dano Crítico aumentado em 28% por 6s. Ele também regenera 12 de Energia Elemental. Energia Elemental pode ser regenerada dessa forma uma vez a cada 14s.",
+                    "image": "/images/weapons/bloodsoaked-ruins.png"
+                },
+                "replacementWeapons": {
+                    "1": {
+                        "name": "Staff of the Scarlet Sands",
+                        "rarity": 5,
+                        "baseAtk": 542,
+                        "substat": "Taxa Crítica",
+                        "value": "44.1%",
+                        "refinement": 1,
+                        "skillEffect": "O personagem com esta arma equipada ganha 52% de sua Proficiência Elemental como bônus de ATK. Quando uma Skill Elemental acerta um oponente o personagem ganha 28% de sua Proficiência Elemental como bônus de ATK por 10s. Máximo de 3 acumulos.",
+                        "image": "/images/weapons/staff-of-the-scarlet-sands.png"
+                    },
+                    "2": {
+                        "name": "Primordial Jade Winged-Spear",
+                        "rarity": 5,
+                        "baseAtk": 674,
+                        "substat": "Taxa Crítica",
+                        "value": "22.1%",
+                        "refinement": 1,
+                        "skillEffect": "Ao atingir oponentes, aumenta o ATK em 3.2% por 6s. Efeito acumula até 7 vezes. Esse efeito só pode ocorrer uma vez a cada 0.3s. Enquanto em possessão do máximo de acumulos, o dano dado é aumentado em 12%.",
+                        "image": "/images/weapons/primordial-jade-winged-spear.png"
+                    },
+                    "3": {
+                        "name": "Fractured Halo",
+                        "rarity": 5,
+                        "baseAtk": 608,
+                        "substat": "Dano Crítico",
+                        "value": "66.2%",
+                        "refinement": 1,
+                        "skillEffect": "Após uma Skill Elemental ou Eplosão Elemental ser desencadeada, o ATK é aumentado em 24% por 20s. Se o personagem com essa arma equipada criar um escudo enquanto esse efeito estiver ativo, todos os membros da equipe dará 40% a mais de dano de Carga Lunar por 20s.",
+                        "image": "/images/weapons/fractured-halo.png"
+                    },
+                    "4": {
+                        "name": "Deathmatch",
+                        "rarity": 4,
+                        "baseAtk": 454,
+                        "substat": "Taxa Crítica",
+                        "value": "36.8%",
+                        "refinement": 5,
+                        "skillEffect": "Se tiver pelo menos 2 inimigos perto, ATK e DEF aumentam em 32%. Se tiver menos que 2 inimigos perto, ATK é aumentado em 48%.",
+                        "image": "/images/weapons/deathmatch.png"
+                    },
+                    "5": {
+                        "name": "Prospector's Shovel",
+                        "rarity": 4,
+                        "baseAtk": 510,
+                        "substat": "ATK",
+                        "value": "41.3%",
+                        "refinement": 5,
+                        "skillEffect": "Dano de Eletricamente Carregado é aumentado em 96%, e o dano de Carga Lunar é aumentado em 24%. Além disso, se o time tiver com efeito 'Moonsign' (mais de 1 personagem de Nod-Krai), o dano de Carga Lunar aumenta adicionalmente em mais 24%.",
+                        "image": "/images/weapons/prospector's-shovel.png"
+                    }
+                },
+                "bestArtifacts": {
+                    "1": {
+                        "name": "Night of the Sky's Unveiling x4",
+                        "2pc": "Proficiência Elemental +80",
+                        "4pc": "Quando membros do grupo próximos acionam Reações Lunares, se o personagem equipado estiver no campo, ganhe a Gleaming Moon: Efeito de Intent por 4s: Aumenta a Taxa CRIT em 15%/30% quando o Moonsign do grupo é Nascent/Ascendent Gleam. O dano da Reação Lunar de todos os membros do grupo é aumentado em 10% para cada efeito de Moonsign diferente que os membros do grupo têm. Os efeitos de Gleaming Moon não podem ser acumulados.",
+                        "image": "/images/artifacts/night-of-the-sky's-unveiling.png"
+                    }
+                },
+                "artifactMainStats": {
+                    "sands": "ATK%",
+                    "goblet": "ATK%",
+                    "circlet": "Dano Crítico ou Taxa Crítica"
+                },
+                "artifactSubStats": [
+                    "Recarga de Energia",
+                    "ATK",
+                    "Taxa Crítica",
+                    "Dano Crítico",
+                    "Proficiência Elemental"
+                ],
+                "talentPriority": [
+                    "Explosão Elemental",
+                    "Skill Elemental",
+                    "Ataque Normal"
+                ]
+            }
+        },
+        "constellations": {
+            "1": {
+                "name": "Part of the Veil of Snow",
+                "effect": "O cooldown básico da Skill Elemental especial é reduzido para 4s. Adicionalmente, quando os membros da equipe realiza reação de Carga Lunar, Flins regenerá 8 Energia Elemental. Esse efeito pode ocorrer uma vez a cada 5.5s."
+            },
+            "2": {
+                "name": "The Devil's Wall",
+                "effect": "Nos próximos 6s após usar a Skill Elemental especial, quando o próximo ataque normal do Flins acertar um oponente, dará um adicional de dano Electro em uma área de efeito equivalente a 50% do ATK do Flins. Esse dano é considerado como dano de Carga Lunar. - Moonsign: Ascendent Gleam: Enquanto Flins está em campo, após seus ataques Electros atingirem um inimigo, a resistência Electro do inimigo irá reduzir em 25% por 7s."
+            },
+            "3": {
+                "name": "Stranger in the Night",
+                "effect": "Aumenta o level da Explosão Elemental em 3."
+            },
+            "4": {
+                "name": "Night on Bald Mountain",
+                "effect": "O ATK de Flins aumenta em 20%. Adicionalmente, seu Talento de Ascensão 'Whispering Flame' é aprimorado: A Proficiência Elemental de Flins é aumentado em 10% de seu ATK. O acréscimo máximo obtido dessa forma é de 220."
+            },
+            "5": {
+                "name": "Exile's Shadow",
+                "effect": "Aumenta o level da Skill Elemental em 3."
+            },
+            "6": {
+                "name": "Songs and Dances of Death",
+                "effect": "O dano que o oponente sofreu pela Carga Lunar de Flins é aumentado em 35%. - Moonsign: Ascendent Gleam: Todos os membros da equipe possuem o dano de Carga Lunar aumentado em 10%."
+            }
+        },
+        "imageCons": "/images/constellations/flins-cons.png",
+        "talents": {
+            "1": {
+                "name": "Symphony of Winter",
+                "effect": "Flins ganhará buff correspondente baseado no Moonsign da equipe. - Moonsign: Ascendent Gleam: Reação de Carga Lunar feita por Flins dará um adicional de 20% de dano."
+            },
+            "2": {
+                "name": "Whispering of Flame",
+                "effect": "A Proficiência Elemental de Flins é aumentado em 8% de seu ATK. O acréscimo máximo obtido dessa forma é de 160."
+            },
+            "3": {
+                "name": "Moonsign Benediction: Old World Secrets",
+                "effect": "Quando um membro da equipe realiza uma reação de Eletricamente Carregado, será convertido na reação de Carga Lunar, a cada 100 de ATK que Flins possuí, será aumentado o dano base da Carga Lunar em 0.7%, até um máximo de 14%. Adicionalmente, quando Flins está na equipe, o Moonsign da equipe aumentará em 1 level."
+            }
+        }
+    },
+    {
+        "id": "traveler-geo",
+        "name": "Traveler (Geo)",
+        "rarity": 5,
+        "elementType": "???",
+        "element": "Geo",
+        "weapon": "Espada",
+        "function": "Sub-dps",
+        "rating": "D",
+        "region": "Região Desconhecida",
+        "description": "O Viajante é o protagonista jogável de Genshin Impact. Na cena de abertura, irmãos gêmeos de outro mundo viajam pelo universo até que Asmoday bloqueia seu caminho. O jogador pode escolher entre Aether (masculino) ou Lumine (feminino) como o Viajante, e o irmão do Viajante acaba capturado. Seu poder de viajar está selado, deixando-os presos em Teyvat. Eles salvam Paimon pescando-a da água e ela os acompanha como sua nova companheira de viagem. Juntos, eles partem em uma jornada para encontrar os Sete e se reunir com o irmão perdido do Viajante. Embora os jogadores possam escolher o nome pelo qual desejam ser chamados, o Irmão do Viajante se refere ao Viajante pelo seu nome verdadeiro, independentemente do nome personalizado. Em Natlan, o Viajante também ganha o Nome Antigo TMN (Tumaini).",
+        "image": "/images/characters/traveler.png",
+        "stats": {
+            "hp": 10875,
+            "atk": 212,
+            "def": 683,
+            "ascensionType": "atkPercent",
+            "ascensionValue": "24.0%"
+        },
+        "strengths": [
+            "Skill Elemental cria plataforma.",
+            "Explosão Elemental pode ser usada para bloquear Danos."
+        ],
+        "weaknesses": [
+            "Skill Elemental pode bloquear os membros do seu time.",
+            "Poder geral não é impressionante."
+        ],
+        "builds": {
+            "sub-dps": {
+                "bestWeapon": {
+                    "name": "Primordial Jade Cutter",
+                    "rarity": 5,
+                    "baseAtk": 542,
+                    "substat": "Taxa Crítica",
+                    "value": "44.1%",
+                    "refinement": 1,
+                    "skillEffect": "Vida aumenta em 20%. Adicionalmente, providencia um bônus de ATK baseado em 1.2% da Vida máxima do personagem.",
+                    "image": "/images/weapons/primordial-jade-cutter.png"
+                },
+                "replacementWeapons": {
+                    "1": {
+                        "name": "Mistsplitter Reforged",
+                        "rarity": 5,
+                        "baseAtk": 674,
+                        "substat": "Dano Crítico",
+                        "value": "44.1%",
+                        "refinement": 1,
+                        "skillEffect": "Ganha 12% de Bônus de Dano Elemental do Elemento do Personagem. No acumulo 1/2/3, Dano Elemental ainda aumenta em mais 8/16/28%. Cada acumulo tem uma duração individual e são obtidos através de: - Ataques normais com Dano Elemental (duração de 5s). - Usando a Explosão Elemental (duração de 10s). - Possuindo menos de 100% de Energia (desaparece quando atinge 100%).",
+                        "image": "/images/weapons/mistsplitter-reforged.png"
+                    },
+                    "2": {
+                        "name": "Festering Desire",
+                        "rarity": 4,
+                        "baseAtk": 510,
+                        "substat": "Recarga de Energia",
+                        "value": "45.9%",
+                        "refinement": 5,
+                        "skillEffect": "Aumenta o dano da Skill Elemental em 32% e a Taxa Crítica da Skill Elemental em 12%.",
+                        "image": "/images/weapons/festering-desire.png"
+                    },
+                    "3": {
+                        "name": "Fleuve Cendre",
+                        "rarity": 4,
+                        "baseAtk": 510,
+                        "substat": "Recarga de Energia",
+                        "value": "45.9%",
+                        "refinement": 5,
+                        "skillEffect": "Aumenta a Taxa Crítica da Skill Elemental em 16%. Adicionalmente, aumenta a Recarga de Energia em 32% por 5s após usar a Skill Elemental.",
+                        "image": "/images/weapons/fleuve-cendre.png"
+                    },
+                    "4": {
+                        "name": "Amenoma Kageuchi",
+                        "rarity": 4,
+                        "baseAtk": 454,
+                        "substat": "ATK",
+                        "value": "55.1%",
+                        "refinement": 5,
+                        "skillEffect": "Após usar a Skill Elemental, ganha 1 Succession Seed. Esse efeito pode ser ativado uma vez a cada 5s. A Succession Seed dura por 30s. Até 3 Succession Seeds podem existir simultaneamente. Após usar a Explosão Elemental, todas as Succession Seeds são consumidas e após 2s, o personagem regenera 12 de Energia a cada semente consumida.",
+                        "image": "/images/weapons/amenoma-kageuchi.png"
+                    }
+                },
+                "bestArtifacts": {
+                    "1": {
+                        "name": "Nighttime Whispers in the Echoing Woods x4",
+                        "2pc": "ATK +18%",
+                        "4pc": "Depois de usar a Skill Elemental, ganha 20% de Bônus de Dano Geo por 10s. Enquanto sobre proteção de escudo criado pela reação Cristalizar, os efeitos acima irá aumentar em 150%, e esse aumento adicional desaparece 1s depois do escudo ser quebrado.",
+                        "image": "/images/artifacts/nighttime-whispers-in-the-echoing-woods.png"
+                    },
+                    "2": {
+                        "name": "Emblem of Severed Fate x4",
+                        "2pc": "Recarga de Energia +20%",
+                        "4pc": "Aumenta o dano da Explosão Elemental em 25% da Recarga de Energia do personagem. Um máximo de 75% de bônus de dano pode ser obtido dessa forma.",
+                        "image": "/images/artifacts/emblem-of-severed-fate.png"
+                    }
+                },
+                "artifactMainStats": {
+                    "sands": "ATK% ou Recarga de Energia",
+                    "goblet": "Bônus de Dano Geo",
+                    "circlet": "Taxa Crítica ou Dano Crítico"
+                },
+                "artifactSubStats": [
+                    "Taxa Crítica",
+                    "Dano Crítico",
+                    "Recarga de Energia",
+                    "ATK%"
+                ],
+                "talentPriority": [
+                    "Explosão Elemental",
+                    "Skill Elemental",
+                    "Ataque Normal"
+                ]
+            }
+        },
+        "constellations": {
+            "1": {
+                "name": "Invincible Stonewall",
+                "effect": "Membros do time que estão na área de efeito da Explosão Elemental tem suas Taxa Crítica aumentadas em 10%, e aumentam sua resistência contra interrupção."
+            },
+            "2": {
+                "name": "Rockcore Meltdown",
+                "effect": "Quando o meteorito criado pela Skill Elemental é destruido, ele também explode, dando dano adicional Geo em área de efeito igual a quantidade de dano dada a Skill Elemental."
+            },
+            "3": {
+                "name": "Will of the Rock",
+                "effect": "Aumenta o level da Explosão Elemental em 3."
+            },
+            "4": {
+                "name": "Reaction Force",
+                "effect": "A onda de choque criada pela Explosão Elemental regenera 5 de Energia para cada inimigo atingido. Um máximo de 25 energias podem ser regeneradas dessa maneira."
+            },
+            "5": {
+                "name": "Meteorite Impact",
+                "effect": "Aumenta o level da Skill Elemental em 3."
+            },
+            "6": {
+                "name": "Everlasting Boulder",
+                "effect": "A barreira criada pela Explosão Elemental dura 5s a mais. O meteorito criado pela Skill Elemental dura 10s a mais."
+            }
+        },
+        "imageCons": "/images/constellations/traveler-geo-cons.png",
+        "talents": {
+            "1": {
+                "name": "Shattered Darkrock",
+                "effect": "Diminui o cooldown da Skill Elemental em 2s."
+            },
+            "2": {
+                "name": "Frenzied Rockslide",
+                "effect": "O golpe final do combo cria colapso, dando 60% de ATK como dano Geo em uma área de efeito"
+            }
+        }
+    }
+]
